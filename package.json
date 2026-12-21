@@ -25,6 +25,9 @@
     },
     "./package.json": "./package.json"
   },
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": ">=20.19.0"
   },
